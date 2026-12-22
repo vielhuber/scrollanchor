@@ -8,7 +8,7 @@
         "smoothscroll-polyfill": "^0.4.4"
     },
     "name": "boilerplate",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "",
     "main": "script.js",
     "author": "",
